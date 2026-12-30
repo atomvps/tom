@@ -1,0 +1,9 @@
+{
+  "map_code": "FREEFIRECF96C8E218EC9305B3512F66EC53B2D0Q602",
+  "match_duration_seconds": 25,
+  "delay_between_rounds_seconds": 5,
+  "rounds_per_account": 100000,
+  "parallel_accounts": 100000,
+  "follow_target_uid": 0,
+  "follow_after_matches": 3
+}

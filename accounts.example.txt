@@ -1,0 +1,2 @@
+# One account per line: uid:password
+# 1234567890:your_password_here

@@ -1,0 +1,9 @@
+{
+  "map_code": "",
+  "match_duration_seconds": 600,
+  "delay_between_rounds_seconds": 15,
+  "rounds_per_account": 1,
+  "parallel_accounts": 5,
+  "follow_target_uid": 0,
+  "follow_after_matches": 3
+}
